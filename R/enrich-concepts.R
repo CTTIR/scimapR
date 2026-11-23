@@ -13,7 +13,7 @@
 #'   `"mesh"` (fetch MeSH terms via PubMed PMID; the concept `score` is 1
 #'   for a major topic of the article and 0 otherwise).
 #' @param verbose Print progress messages?
-#' @param api_key OpenAlex API key, sent in the authorization header.
+#' @param api_key OpenAlex API key, sent in the `Authorization` header.
 #' @param call Caller environment for error reporting.
 #'
 #' @return An `sm_corpus` object with updated `concepts` table and new
@@ -129,7 +129,8 @@ sm_enrich_concepts <- function(corpus,
   }
 
   n_enriched <- length(new_concepts)
-  .sm_done("Added concepts for {n_enriched} works via OpenAlex.")
+  .sm_done("Added concepts for {n_enriched} works via OpenAlex.",
+           verbose = verbose)
   corpus
 }
 
@@ -251,6 +252,6 @@ sm_enrich_concepts <- function(corpus,
   }
 
   n_enriched <- length(new_concepts)
-  .sm_done("Added MeSH terms for {n_enriched} works.")
+  .sm_done("Added MeSH terms for {n_enriched} works.", verbose = verbose)
   corpus
 }

@@ -524,7 +524,7 @@
 #' )
 #' fix <- sm_affiliation_match(fix, dict)
 #' lead <- sm_its(fix, intervention_year = 2021, outcome = "leadership",
-#'                institutions = "Public Services Hospital Northtown")
+#'                institutions = "Northtown General Hospital")
 #' lead$series
 sm_its <- function(corpus,
                    intervention_year,
@@ -755,6 +755,7 @@ autoplot.sm_its <- function(object, ...) {
   }
 
   p +
+    ggplot2::scale_x_continuous(breaks = .year_breaks) +
     sm_theme() +
     ggplot2::labs(
       title = paste0("Interrupted time series: ", object$outcome),

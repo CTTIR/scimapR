@@ -20,7 +20,18 @@ A \code{ggplot} object.
 }
 \description{
 Strategic diagram plotting clusters by centrality (external links) and
-density (internal links), following Callon et al.
+density (internal links), following Callon et al. (1991).
+}
+\details{
+The axes are simple, corpus-internal proxies for Callon's measures, not
+the equivalence-index sums of Callon et al. (1991). With a concepts
+table, a cluster's centrality is the share of its distinct concepts that
+also occur in other clusters, and its density is the number of distinct
+concepts per work of the cluster. Without concepts, centrality is the
+cluster's mean citation count divided by the highest mean citation count
+of any cluster, and density its number of works divided by the size of
+the largest cluster. The dashed lines mark the medians. When
+every concept occurs in several clusters, all clusters get centrality 1.
 }
 \examples{
 \dontshow{if (requireNamespace("dbscan", quietly = TRUE) && requireNamespace("uwot", quietly = TRUE) && requireNamespace("ggrepel", quietly = TRUE)) withAutoprint(\{ # examplesIf}
@@ -28,6 +39,12 @@ corpus <- sm_example_corpus(with_embeddings = TRUE, seed = 42)
 corpus <- sm_cluster_hdbscan(corpus, min_cluster_size = 10)
 sm_plot_thematic_map(corpus)
 \dontshow{\}) # examplesIf}
+}
+\references{
+Callon, M., Courtial, J. P., & Laville, F. (1991). Co-word analysis as a
+tool for describing the network of interactions between basic and
+technological research: The case of polymer chemistry. \emph{Scientometrics},
+22(1), 155--205. \doi{10.1007/BF02019280}
 }
 \seealso{
 Other plots:
