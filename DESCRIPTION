@@ -5,7 +5,7 @@ Version: 0.5.0
 Authors@R:
     person("R.", "Heller", email = "raban.heller@uni-ulm.de",
            role = c("aut", "cre", "cph"),
-           comment = c(ORCID = "0000-0001-8006-9742"))
+           comment = c(ORCID = "0000-0001-8006-9742", affiliation = "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin"))
 Description: A comprehensive toolkit for bibliometric and scientometric
     analysis, designed as a complement to the foundational 'bibliometrix'
     package (Aria & Cuccurullo, 2017, <doi:10.1016/j.joi.2017.08.007>).
