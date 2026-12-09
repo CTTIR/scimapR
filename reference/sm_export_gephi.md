@@ -42,6 +42,6 @@ Other export:
 corpus <- sm_example_corpus()
 net <- sm_network_cocitation(corpus)
 sm_export_gephi(net, tempfile(fileext = ".gexf"))
-#> ✔ Network exported to /tmp/RtmpC6zx45/file1f8d63177c10.gexf
+#> ✔ Network exported to /tmp/RtmplxdoBe/file1c4f58f2f8ff.gexf
 # }
 ```

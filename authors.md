@@ -4,8 +4,7 @@
 
 - **R. Heller**. Author, maintainer, copyright holder.
   [](https://orcid.org/0000-0001-8006-9742)  
-  Ulm University; Technische Universität Berlin; Charité –
-  Universitätsmedizin Berlin
+  Ulm University
 
 ## Citation
 

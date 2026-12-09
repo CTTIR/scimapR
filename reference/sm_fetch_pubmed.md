@@ -90,7 +90,7 @@ if (requireNamespace("curl", quietly = TRUE) && curl::has_internet()) {
   print(corpus)
 }
 #> ℹ Searching PubMed for: "bibliometrics[tiab]"
-#> ℹ Found 6401 results; fetching 5 records.
+#> ℹ Found 6402 results; fetching 5 records.
 #> ℹ Fetched 5 / 5 PubMed records.
 #> ✔ Parsed 5 PubMed records into sm_corpus.
 #> 
