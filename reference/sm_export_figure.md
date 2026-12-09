@@ -81,5 +81,5 @@ corpus <- sm_example_corpus(n_works = 20)
 p <- sm_plot_production(corpus)
 path <- tempfile(fileext = ".png")
 sm_export_figure(p, path, multi_dpi = FALSE)
-#> ✔ Saved figure to: /tmp/RtmpijSYko/file20a069499da1.png
+#> ✔ Saved figure to: /tmp/RtmpC6zx45/file1f8d6d5edbee.png
 ```

@@ -50,7 +50,7 @@ print(corpus)
 #> Sources (journals): 10
 #> Embeddings: 100 x 64
 #> Provenance: synthetic (100)
-#> Status: Unlocked (last refreshed: 2026-12-09 13:03 UTC)
+#> Status: Unlocked (last refreshed: 2026-12-09 14:21 UTC)
 ```
 
 ## Exploring the corpus

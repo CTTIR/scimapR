@@ -66,10 +66,10 @@ Other export:
 corpus <- sm_example_corpus(n_works = 10)
 path <- tempfile(fileext = ".zip")
 sm_export_zip(corpus, path, include = c("rds", "certificate"))
-#> ✔ Corpus saved to /tmp/RtmpijSYko/scimapR-bundle-20a030a9e459/corpus.rds
+#> ✔ Corpus saved to /tmp/RtmpC6zx45/scimapR-bundle-1f8d6ee7d3a9/corpus.rds
 #> ✔ Certificate written to
-#>   /tmp/RtmpijSYko/scimapR-bundle-20a030a9e459/certificate.yaml.
+#>   /tmp/RtmpC6zx45/scimapR-bundle-1f8d6ee7d3a9/certificate.yaml.
 #> ✔ Certificate created. Corpus hash: a546529b2811
-#> ✔ Bundle saved to /tmp/RtmpijSYko/file20a012d2053.zip
+#> ✔ Bundle saved to /tmp/RtmpC6zx45/file1f8d96c292d.zip
 # }
 ```
