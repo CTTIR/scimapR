@@ -180,7 +180,7 @@ print(q)
 #> ── <sm_question> ───────────────────────────────────────────────────────────────
 #> ID: Q-c4c29fe2ebe4f3d3
 #> Framework: PICO
-#> Created: 2026-11-24 15:23:50
+#> Created: 2026-12-09 13:02:41
 #> 
 #> Question:
 #> Does immunotherapy improve survival in metastatic melanoma?

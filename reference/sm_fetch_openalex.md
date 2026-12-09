@@ -156,15 +156,62 @@ if (requireNamespace("curl", quietly = TRUE) && curl::has_internet()) {
   print(corpus)
 }
 #> ℹ Fetching works from OpenAlex...
-#> ℹ Fetched 5 / 5 works.
-#> ✔ Parsed 5 OpenAlex works into sm_corpus.
-#> 
-#> ── <sm_corpus> ─────────────────────────────────────────────────────────────────
-#> Works: 5 | Authors: 8 | Institutions: 0
-#> Years: 2006 - 2021
-#> Sources (journals): 5
-#> Embeddings: none
-#> Provenance: openalex (5)
-#> Status: Unlocked (last refreshed: never)
+#> Error in eval(expr, envir) : OpenAlex API request failed.
+#> ℹ 0 works had been fetched; none are returned.
+#> Caused by error:
+#> ! OpenAlex refused the request with HTTP 429 (too many requests).
+#> ℹ The request budget resets at 2026-12-09 13:02:18 UTC (in about 1 minute).
+#> ℹ No API key was sent: requests without a key share one small daily budget with
+#>   everyone on the same network address. Set a free OpenAlex API key in the
+#>   OPENALEX_API_KEY environment variable, or pass it as api_key.
+#> [1] "Error in eval(expr, envir) : \033[1m\033[22mOpenAlex API request failed.\n\033[36mℹ\033[39m 0 works had been fetched; none are returned.\n\033[1mCaused by error:\033[22m\n\033[1m\033[22m\033[33m!\033[39m OpenAlex refused the request with HTTP 429 (too many requests).\n\033[36mℹ\033[39m The request budget resets at 2026-12-09 13:02:18 UTC (in about 1 minute).\n\033[36mℹ\033[39m No API key was sent: requests without a key share one small daily budget with\n  everyone on the same network address. Set a free OpenAlex API key in the\n  OPENALEX_API_KEY environment variable, or pass it as api_key.\n"
+#> attr(,"class")
+#> [1] "try-error"
+#> attr(,"condition")
+#> <error/scimapR_openalex_rate_limit>
+#> Error:
+#> ! OpenAlex API request failed.
+#> ℹ 0 works had been fetched; none are returned.
+#> Caused by error:
+#> ! OpenAlex refused the request with HTTP 429 (too many requests).
+#> ℹ The request budget resets at 2026-12-09 13:02:18 UTC (in about 1 minute).
+#> ℹ No API key was sent: requests without a key share one small daily budget with
+#>   everyone on the same network address. Set a free OpenAlex API key in the
+#>   OPENALEX_API_KEY environment variable, or pass it as api_key.
+#> ---
+#> Backtrace:
+#>      ▆
+#>   1. └─pkgdown::build_site_github_pages(new_process = FALSE, install = FALSE)
+#>   2.   └─pkgdown::build_site(...)
+#>   3.     └─pkgdown:::build_site_local(...)
+#>   4.       └─pkgdown::build_reference(...)
+#>   5.         ├─pkgdown:::unwrap_purrr_error(...)
+#>   6.         │ └─base::withCallingHandlers(...)
+#>   7.         └─purrr::map(...)
+#>   8.           └─purrr:::map_("list", .x, .f, ..., .progress = .progress)
+#>   9.             ├─purrr:::with_indexed_errors(...)
+#>  10.             │ └─base::withCallingHandlers(...)
+#>  11.             ├─purrr:::call_with_cleanup(...)
+#>  12.             └─pkgdown (local) .f(.x[[i]], ...)
+#>  13.               ├─base::withCallingHandlers(...)
+#>  14.               └─pkgdown:::data_reference_topic(...)
+#>  15.                 └─pkgdown:::run_examples(...)
+#>  16.                   └─pkgdown:::highlight_examples(code, topic, env = env)
+#>  17.                     └─downlit::evaluate_and_highlight(...)
+#>  18.                       └─evaluate::evaluate(code, child_env(env), new_device = TRUE, output_handler = output_handler)
+#>  19.                         ├─base::withRestarts(...)
+#>  20.                         │ └─base (local) withRestartList(expr, restarts)
+#>  21.                         │   ├─base (local) withOneRestart(withRestartList(expr, restarts[-nr]), restarts[[nr]])
+#>  22.                         │   │ └─base (local) doWithOneRestart(return(expr), restart)
+#>  23.                         │   └─base (local) withRestartList(expr, restarts[-nr])
+#>  24.                         │     └─base (local) withOneRestart(expr, restarts[[1L]])
+#>  25.                         │       └─base (local) doWithOneRestart(return(expr), restart)
+#>  26.                         ├─evaluate:::with_handlers(...)
+#>  27.                         │ ├─base::eval(call)
+#>  28.                         │ │ └─base::eval(call)
+#>  29.                         │ └─base::withCallingHandlers(...)
+#>  30.                         ├─base::withVisible(eval(expr, envir))
+#>  31.                         └─base::eval(expr, envir)
+#>  32.                           └─base::eval(expr, envir)
 # }
 ```

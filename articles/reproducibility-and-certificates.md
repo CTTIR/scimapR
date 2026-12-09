@@ -42,12 +42,12 @@ head(sm_provenance(corpus))
 #> # A tibble: 6 × 8
 #>   work_id    source    source_id_external fetch_date          query       engine
 #>   <chr>      <chr>     <chr>              <dttm>              <chr>       <chr> 
-#> 1 W000000001 synthetic NA                 2026-11-24 15:24:39 sm_example… native
-#> 2 W000000002 synthetic NA                 2026-11-24 15:24:39 sm_example… native
-#> 3 W000000003 synthetic NA                 2026-11-24 15:24:39 sm_example… native
-#> 4 W000000004 synthetic NA                 2026-11-24 15:24:39 sm_example… native
-#> 5 W000000005 synthetic NA                 2026-11-24 15:24:39 sm_example… native
-#> 6 W000000006 synthetic NA                 2026-11-24 15:24:39 sm_example… native
+#> 1 W000000001 synthetic NA                 2026-12-09 13:03:21 sm_example… native
+#> 2 W000000002 synthetic NA                 2026-12-09 13:03:21 sm_example… native
+#> 3 W000000003 synthetic NA                 2026-12-09 13:03:21 sm_example… native
+#> 4 W000000004 synthetic NA                 2026-12-09 13:03:21 sm_example… native
+#> 5 W000000005 synthetic NA                 2026-12-09 13:03:21 sm_example… native
+#> 6 W000000006 synthetic NA                 2026-12-09 13:03:21 sm_example… native
 #> # ℹ 2 more variables: scimapR_version <chr>, prompt_hash <chr>
 ```
 
@@ -68,7 +68,7 @@ cert <- sm_certificate(corpus)
 str(cert, max.level = 1)
 #> List of 20
 #>  $ certificate_version: chr "1.0"
-#>  $ created            : POSIXct[1:1], format: "2026-11-24 15:24:40"
+#>  $ created            : POSIXct[1:1], format: "2026-12-09 13:03:21"
 #>  $ scimapR_version    : chr "0.5.0"
 #>  $ r_version          : chr "4.6.2"
 #>  $ platform           : chr "unix"
@@ -134,7 +134,7 @@ sm_verify_certificate(corpus, cert)$checks[, c("check", "status")]
 #> 3 n_authors                  pass  
 #> 4 n_institutions             pass  
 #> 5 n_references               pass  
-#> 6 input:file2b6f2c9d930b.csv pass
+#> 6 input:file3087161de6d5.csv pass
 
 # once the file changes, its check fails
 cat("10.9999/example.2,Unit B\n", file = tracker, append = TRUE)
@@ -156,7 +156,7 @@ them it stops and names the files and the code that read them.
 
 tmp <- tempfile(fileext = ".rds")
 sm_save_corpus(corpus, tmp)
-#> ✔ Corpus saved to /tmp/RtmpjB7kYe/file2b6f57f6fc32.rds
+#> ✔ Corpus saved to /tmp/Rtmpovw8oT/file308767bb5108.rds
 loaded <- sm_load_corpus(tmp)
 nrow(loaded$works)
 #> [1] 200
@@ -168,7 +168,7 @@ nrow(loaded$works)
 
 snap_path <- tempfile(fileext = ".rds")
 sm_snapshot(corpus, snap_path)
-#> ✔ Corpus snapshot saved to /tmp/RtmpjB7kYe/file2b6f1a9d465d.rds.
+#> ✔ Corpus snapshot saved to /tmp/Rtmpovw8oT/file308771425dbd.rds.
 #> ℹ Size: 121K | Hash: 66fe240fbf4f
 ```
 
@@ -177,7 +177,7 @@ sm_snapshot(corpus, snap_path)
 ``` r
 
 sm_cite_corpus(corpus)
-#> Corpus assembled using scimapR v0.5.0 on 2026-11-24. Contains 200 works by 80 authors (2015-2024). Data sources: synthetic. Corpus hash: 66fe240fbf4f.
+#> Corpus assembled using scimapR v0.5.0 on 2026-12-09. Contains 200 works by 80 authors (2015-2024). Data sources: synthetic. Corpus hash: 66fe240fbf4f.
 ```
 
 ## Locking a corpus

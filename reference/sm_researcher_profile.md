@@ -79,8 +79,8 @@ if (requireNamespace("curl", quietly = TRUE) && curl::has_internet()) {
 #> ✔ Parsed 20 OpenAlex works into sm_corpus.
 #> 
 #> ── <sm_corpus> ─────────────────────────────────────────────────────────────────
-#> Works: 20 | Authors: 81 | Institutions: 0
-#> Years: 2004 - 2025
+#> Works: 20 | Authors: 64 | Institutions: 0
+#> Years: 2004 - 2026
 #> Sources (journals): 19
 #> Embeddings: none
 #> Provenance: openalex (20)

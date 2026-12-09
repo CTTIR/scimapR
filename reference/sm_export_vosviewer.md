@@ -49,7 +49,7 @@ Other export:
 corpus <- sm_example_corpus()
 net <- sm_network_cocitation(corpus)
 sm_export_vosviewer(net, tempfile(fileext = ".tsv"))
-#> ✔ Network exported for VOSviewer to /tmp/RtmpFbrNij/file1b867dee3d04.tsv
+#> ✔ Network exported for VOSviewer to /tmp/RtmpijSYko/file20a0266ed453.tsv
 # The matching map file is written beside the network file.
 # }
 ```
