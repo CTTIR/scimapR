@@ -15,15 +15,11 @@ inst/CITATION and a dedicated vignette credit Aria & Cuccurullo's work.
 
 ## Test environments
 
-* Local: macOS (aarch64-apple-darwin), R 4.6.1, 14 November 2026:
-  full `R CMD check --as-cran` on the built source tarball, including
-  PDF manual compilation with TinyTeX (TeX Live 2026) and HTML manual
-  validation. This supersedes the earlier local check environment.
-  The optional package 'arrow' (26.0.1) was available locally; the
-  earlier missing-package limitation no longer describes this environment.
-* GitHub Actions (r-lib/actions v2, `--as-cran`):
-  macos-latest (release), windows-latest (release),
-  ubuntu-latest (devel, release, oldrel-1)
+* Local: Ubuntu 26.04.1 LTS, x86_64, R 4.6.2 (2026-10-29),
+  checked 17 December 2026. Full `R CMD build` and
+  `R CMD check --as-cran` on the source tarball, including live
+  `\donttest{}` examples, tests, rebuilt vignettes and PDF/HTML manuals.
+  All suggested packages required by the check were installed.
 
 ## R CMD check results
 
@@ -32,6 +28,10 @@ inst/CITATION and a dedicated vignette credit Aria & Cuccurullo's work.
 * checking CRAN incoming feasibility ... NOTE
   New submission
 
+The test suite passes 5,541 assertions, with 20 expected skips and no
+failures or warnings. The HTTP timeout regression uses a local delayed
+server; 162 focused HTTP, retry and fetch assertions also pass.
+
 ## Notes for CRAN
 
 * Web APIs: the package can query OpenAlex, Crossref, Semantic Scholar,
@@ -39,14 +39,16 @@ inst/CITATION and a dedicated vignette credit Aria & Cuccurullo's work.
   and Altmetric. Examples that use a web service are in `\donttest{}`,
   run only when `curl::has_internet()` is true, request at most a few
   records and wrap the request in `try()`, so an unavailable or
-  rate-limited service does not fail the check. Those that need an API key
+  rate-limited service does not fail the check. HTTP attempts default to
+  a 30-second timeout, configurable with `scimapR.request_timeout`; explicit
+  request deadlines are preserved. Those that need an API key
   or a contact e-mail address (Altmetric, Overton, Unpaywall, a chat
   provider) also run only when the key or address is set in its environment
   variable. The two examples that need Python with a downloaded embedding
   model are in `\dontrun{}` with a comment saying why. Tests use recorded
   responses or mocks and skip any live request on CRAN, and the vignettes
   work on bundled synthetic data.
-* All examples that run use bundled example files
+* Offline examples use bundled example files
   (`sm_example_files()`), the `sm_example_corpus()` generator or small
   files written to `tempdir()`.
 * Python-dependent embedding functions degrade gracefully when
