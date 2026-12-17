@@ -1,6 +1,18 @@
 # Shared requests use explicit retries so mocked responses follow the same path.
 .sm_http_perform <- function(req, service, max_tries = 3L, max_wait = 60,
                              call = rlang::caller_env()) {
+  if (is.null(req$options$timeout_ms) && is.null(req$options$timeout)) {
+    seconds <- getOption("scimapR.request_timeout", 30)
+    if (!is.numeric(seconds) || is.complex(seconds) || length(seconds) != 1L ||
+        !is.finite(seconds) || seconds <= 0 || !is.finite(seconds * 1000)) {
+      cli::cli_abort(
+        paste0("Option {.code scimapR.request_timeout} must be ",
+               "a positive finite duration in seconds."),
+        class = "scimapR_invalid_timeout", call = call
+      )
+    }
+    req <- httr2::req_timeout(req, ceiling(seconds * 1000) / 1000)
+  }
   req <- httr2::req_error(req, is_error = function(resp) FALSE)
   for (attempt in seq_len(max_tries)) {
     resp <- tryCatch(httr2::req_perform(req), error = identity)
@@ -198,7 +210,9 @@
     resp <- .sm_http_perform(req, service, max_tries, max_wait, call)
     read(resp)
   }, error = function(cnd) {
-    if (inherits(cnd, "scimapR_request_failed")) stop(cnd)
+    if (inherits(cnd, c("scimapR_request_failed", "scimapR_invalid_timeout"))) {
+      stop(cnd)
+    }
     cli::cli_abort(
       "{service} response could not be read.",
       class = c("scimapR_network_error", "scimapR_request_failed"),
