@@ -2,6 +2,11 @@
 
 ## scimapR 0.5.0
 
+- Native API requests now have a 30-second limit per attempt,
+  configurable with `options(scimapR.request_timeout = ...)`. Explicit
+  request deadlines, bounded retries and partial-result error handling
+  are preserved.
+
 - [`sm_plot_landscape()`](https://cttir.github.io/scimapR/reference/sm_plot_landscape.md)
   uses one UMAP thread, including when retrying PCA, instead of
   automatically using a machine-dependent number of threads.

@@ -59,6 +59,14 @@ A comprehensive toolkit for bibliometric and scientometric analysis, designed as
 
 
     <div class="section level2">
+    <h2 id="request-timeouts">Request timeouts<a class="anchor" aria-label="anchor" href="#request-timeouts"></a></h2>
+    <p>Native API requests have a 30-second limit per attempt. Set
+<code>options(scimapR.request_timeout = 60)</code> to change the default in seconds;
+the value must be positive and finite. Explicit request limits are retained.
+Timeouts follow the existing bounded retry and partial-result error handling.
+This is a per-attempt limit, not a time limit for an entire paginated fetch.</p>
+    </div>
+    <div class="section level2">
     <h2 id="see-also">See also<a class="anchor" aria-label="anchor" href="#see-also"></a></h2>
     <div class="dont-index"><p>Useful links:</p><ul><li><p><a href="https://github.com/CTTIR/scimapR" class="external-link">https://github.com/CTTIR/scimapR</a></p></li>
 <li><p><a href="https://cttir.github.io/scimapR/">https://cttir.github.io/scimapR/</a></p></li>
