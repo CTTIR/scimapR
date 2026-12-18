@@ -57,8 +57,8 @@ knitr::opts_chunk$set(
 
 ## Semantic research landscape
 
-scimapR uses text embeddings to discover research clusters and visualise
-the intellectual structure of a field.
+In scimapR, text embeddings are used to identify research clusters and to
+visualise the intellectual structure of a field.
 
 ```{r setup}
 library(scimapR)

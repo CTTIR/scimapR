@@ -52,9 +52,9 @@ knitr::opts_chunk$set(
 
 ## What is scimapR?
 
-scimapR is a comprehensive toolkit for bibliometric and scientometric
-analysis in R. It is designed as a complement to the foundational
-[bibliometrix](https://www.bibliometrix.org/) package, adding:
+scimapR provides a comprehensive set of tools for bibliometric and
+scientometric analyses in R. It is designed as a complement to the
+foundational [bibliometrix](https://www.bibliometrix.org/) package, adding:
 
 - **Live corpus refresh** with staleness tracking and locking
 - **Research questions as first-class objects** with LLM-grounded screening

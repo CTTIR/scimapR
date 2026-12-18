@@ -50,12 +50,11 @@ knitr::opts_chunk$set(
 
 ## Why certificates?
 
-Every bibliometric analysis starts with a corpus, but most analyses don't
-document *how* the corpus was built. scimapR's corpus certificates solve
-this: they are structured YAML documents that record the corpus hash, the
-steps behind the corpus and the local files it was built from, so that
-another researcher can check a corpus against them and run its searches
-again.
+The corpus is the basis of any bibliometric analysis. In most analyses, *how*
+the corpus was assembled remains undocumented. In scimapR, the corpus hash,
+the individual steps and the local source files are recorded in structured
+YAML certificates. These records allow another researcher to verify the corpus
+and repeat the searches.
 
 ```{r setup}
 library(scimapR)

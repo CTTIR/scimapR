@@ -50,8 +50,8 @@ knitr::opts_chunk$set(
 
 ## Research questions as objects
 
-scimapR treats research questions as structured objects, not just query
-strings.
+In scimapR, a research question is represented by a structured object
+extending beyond the query string.
 
 ```{r setup}
 library(scimapR)
@@ -75,7 +75,7 @@ print(rq)
 corpus <- sm_corpus_for_question(rq, sources = c("pubmed", "openalex"))
 ```
 
-For this vignette, we use the synthetic example corpus:
+The following analyses are based on the synthetic example corpus:
 
 ```{r synthetic}
 corpus <- sm_example_corpus(with_screening = TRUE, seed = 42)
