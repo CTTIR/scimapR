@@ -34,7 +34,6 @@ resource_files:
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/CTTIR/scimapR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/scimapR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/scimapR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/scimapR/)
-[![CRAN status](https://www.r-pkg.org/badges/version/scimapR)](https://CRAN.R-project.org/package=scimapR)
 [![Codecov test coverage](https://codecov.io/gh/CTTIR/scimapR/branch/main/graph/badge.svg)](https://app.codecov.io/gh/CTTIR/scimapR?branch=main)
 [![CRAN downloads](https://cranlogs.r-pkg.org/badges/scimapR)](https://cran.r-project.org/package=scimapR)
 [![CRAN downloads total](https://cranlogs.r-pkg.org/badges/grand-total/scimapR)](https://cran.r-project.org/package=scimapR)
@@ -55,12 +54,12 @@ library(scimapR)
 
 ## Bring your own relational data (recommended)
 
-If your data is already tabular -- a manual tracker, an institutional export, a
-spreadsheet of works -- the most robust entry point is
+For data already available in tabular form, such as a manual tracker, an
+institutional export or a spreadsheet of works, the most robust entry point is
 `sm_corpus_from_tables()`. It validates the required columns, coerces types,
-fills missing optional tables with correctly-typed 0-row tibbles, and returns a
-ready `sm_corpus`, side-stepping format-specific parsers entirely. A works-only
-corpus is perfectly valid:
+fills missing optional tables with correctly-typed 0-row tibbles, and returns
+a ready `sm_corpus`, side-stepping format-specific parsers entirely. A
+works-only corpus is perfectly valid:
 
 ```{r from-tables}
 works <- data.frame(
@@ -145,7 +144,8 @@ corpus <- sm_fetch_openalex(
 )
 ```
 
-All API fetchers populate the provenance table for reproducibility tracking.
+Each API fetcher records provenance in the corresponding table to support
+reproducibility.
 
 ## Deduplication
 

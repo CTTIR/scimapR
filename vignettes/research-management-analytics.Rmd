@@ -34,7 +34,6 @@ resource_files:
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/CTTIR/scimapR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/scimapR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/scimapR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/scimapR/)
-[![CRAN status](https://www.r-pkg.org/badges/version/scimapR)](https://CRAN.R-project.org/package=scimapR)
 [![Codecov test coverage](https://codecov.io/gh/CTTIR/scimapR/branch/main/graph/badge.svg)](https://app.codecov.io/gh/CTTIR/scimapR?branch=main)
 [![CRAN downloads](https://cranlogs.r-pkg.org/badges/scimapR)](https://cran.r-project.org/package=scimapR)
 [![CRAN downloads total](https://cranlogs.r-pkg.org/badges/grand-total/scimapR)](https://cran.r-project.org/package=scimapR)
@@ -53,10 +52,11 @@ knitr::opts_chunk$set(
 library(scimapR)
 ```
 
-This article walks an end-to-end research-management study: auditing an
+The research-management study presented here comprises auditing an
 institution's publication output against a ground-truth tracker, capturing
 affiliations robustly, evaluating whether an intervention changed output, and
-summarising impact defensibly. Everything runs on synthetic example data.
+summarising impact defensibly. All analyses are performed using synthetic
+example data.
 
 ## A reproducible starting corpus
 
@@ -79,7 +79,8 @@ corpus <- sm_corpus_from_tables(list(works = works))
 corpus
 ```
 
-For the rest of the article we use the larger built-in synthetic corpus.
+The subsequent analyses are based on the larger synthetic corpus supplied with
+the package.
 
 ```{r corpus}
 corpus <- sm_example_corpus(n_works = 200, seed = 1)
@@ -87,9 +88,9 @@ corpus <- sm_example_corpus(n_works = 200, seed = 1)
 
 ## 1. Coverage auditing
 
-Suppose a manual tracker lists the works the institution *should* have. We can
-measure recall and precision of the corpus against it, and see which years are
-worst covered.
+Suppose a manual tracker lists the works the institution *should* have. This
+reference allows us to assess the recall and precision of the corpus and to
+identify the years with the lowest coverage.
 
 ```{r coverage}
 reference <- corpus$works[1:150, c("work_id", "doi", "title", "year")]
@@ -189,8 +190,9 @@ ggplot2::autoplot(its)
 For citation-based outcomes, citation-immature recent years are excluded
 automatically (`sm_citation_maturity()` exposes the same flags on `works`).
 
-A treated-vs-control comparison uses difference-in-differences. Here we tag two
-illustrative institution groups, giving each work to one of them.
+A treated-vs-control comparison uses difference-in-differences. In this
+example, two institutional groups are defined and each work is assigned to one
+of the two groups.
 
 ```{r did}
 group <- rep(c("Treated Inst", "Control Inst"),
