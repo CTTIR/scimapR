@@ -107,8 +107,8 @@
 <div class="section level2">
 <h2 id="research-questions-as-objects">Research questions as objects<a class="anchor" aria-label="anchor" href="#research-questions-as-objects"></a>
 </h2>
-<p>scimapR treats research questions as structured objects, not just
-query strings.</p>
+<p>In scimapR, a research question is represented by a structured object
+extending beyond the query string.</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/CTTIR/scimapR" class="external-link">scimapR</a></span><span class="op">)</span></span></code></pre></div>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
@@ -124,7 +124,7 @@ query strings.</p>
 <span><span class="co">#&gt; <span style="color: #00BBBB;">──</span> <span style="font-weight: bold;">&lt;sm_question&gt;</span> <span style="color: #00BBBB;">───────────────────────────────────────────────────────────────</span></span></span>
 <span><span class="co">#&gt; <span style="font-weight: bold;">ID:</span> Q-ecd0161dbb634ba3</span></span>
 <span><span class="co">#&gt; <span style="font-weight: bold;">Framework:</span> PICO</span></span>
-<span><span class="co">#&gt; <span style="font-weight: bold;">Created:</span> 2026-12-18 10:56:26</span></span>
+<span><span class="co">#&gt; <span style="font-weight: bold;">Created:</span> 2026-12-18 17:22:31</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; <span style="font-weight: bold;">Question:</span></span></span>
 <span><span class="co">#&gt; Does spatial transcriptomics improve outcome prediction in colorectal cancer?</span></span>
@@ -152,7 +152,7 @@ query strings.</p>
 <div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># In production, this hits APIs:</span></span>
 <span><span class="va">corpus</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/sm_corpus_for_question.html">sm_corpus_for_question</a></span><span class="op">(</span><span class="va">rq</span>, sources <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"pubmed"</span>, <span class="st">"openalex"</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<p>For this vignette, we use the synthetic example corpus:</p>
+<p>The following analyses are based on the synthetic example corpus:</p>
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">corpus</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/sm_example_corpus.html">sm_example_corpus</a></span><span class="op">(</span>with_screening <span class="op">=</span> <span class="cn">TRUE</span>, seed <span class="op">=</span> <span class="fl">42</span><span class="op">)</span></span></code></pre></div>
 </div>

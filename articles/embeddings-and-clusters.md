@@ -17,8 +17,8 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Semantic research landscape
 
-scimapR uses text embeddings to discover research clusters and visualise
-the intellectual structure of a field.
+In scimapR, text embeddings are used to identify research clusters and
+to visualise the intellectual structure of a field.
 
 ``` r
 
@@ -69,7 +69,7 @@ head(labels)
 #> Sources (journals): 5
 #> Embeddings: 6 x 64
 #> Provenance: synthetic (6)
-#> Status: Unlocked (last refreshed: 2026-12-18 10:56 UTC)
+#> Status: Unlocked (last refreshed: 2026-12-18 17:22 UTC)
 ```
 
 ## Thematic map

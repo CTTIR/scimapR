@@ -15,11 +15,11 @@ MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](https://opensource.or
 [![Lifecycle:
 experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 
-This article walks an end-to-end research-management study: auditing an
+The research-management study presented here comprises auditing an
 institution’s publication output against a ground-truth tracker,
 capturing affiliations robustly, evaluating whether an intervention
-changed output, and summarising impact defensibly. Everything runs on
-synthetic example data.
+changed output, and summarising impact defensibly. All analyses are
+performed using synthetic example data.
 
 ## A reproducible starting corpus
 
@@ -45,7 +45,8 @@ corpus <- sm_corpus_from_tables(list(works = works))
 corpus
 ```
 
-For the rest of the article we use the larger built-in synthetic corpus.
+The subsequent analyses are based on the larger synthetic corpus
+supplied with the package.
 
 ``` r
 
@@ -55,8 +56,8 @@ corpus <- sm_example_corpus(n_works = 200, seed = 1)
 ## 1. Coverage auditing
 
 Suppose a manual tracker lists the works the institution *should* have.
-We can measure recall and precision of the corpus against it, and see
-which years are worst covered.
+This reference allows us to assess the recall and precision of the
+corpus and to identify the years with the lowest coverage.
 
 ``` r
 
@@ -210,9 +211,9 @@ automatically
 ([`sm_citation_maturity()`](https://cttir.github.io/scimapR/reference/sm_citation_maturity.md)
 exposes the same flags on `works`).
 
-A treated-vs-control comparison uses difference-in-differences. Here we
-tag two illustrative institution groups, giving each work to one of
-them.
+A treated-vs-control comparison uses difference-in-differences. In this
+example, two institutional groups are defined and each work is assigned
+to one of the two groups.
 
 ``` r
 

@@ -17,9 +17,9 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Equity and representation audit
 
-scimapR includes built-in tools for auditing geographic, gender,
-funding, and open-access representation – with explicit confidence
-reporting and limitation caveats.
+The tools provided in scimapR assess geographic, gender, funding and
+open-access representation. Confidence and limitations are reported
+explicitly.
 
 ``` r
 

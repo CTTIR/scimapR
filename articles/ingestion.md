@@ -17,8 +17,9 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Bring your own relational data (recommended)
 
-If your data is already tabular – a manual tracker, an institutional
-export, a spreadsheet of works – the most robust entry point is
+For data already available in tabular form, such as a manual tracker, an
+institutional export or a spreadsheet of works, the most robust entry
+point is
 [`sm_corpus_from_tables()`](https://cttir.github.io/scimapR/reference/sm_corpus_from_tables.md).
 It validates the required columns, coerces types, fills missing optional
 tables with correctly-typed 0-row tibbles, and returns a ready
@@ -173,8 +174,8 @@ corpus <- sm_fetch_openalex(
 )
 ```
 
-All API fetchers populate the provenance table for reproducibility
-tracking.
+Each API fetcher records provenance in the corresponding table to
+support reproducibility.
 
 ## Deduplication
 

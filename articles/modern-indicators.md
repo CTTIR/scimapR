@@ -17,8 +17,8 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Beyond the h-index
 
-scimapR implements several modern citation indicators that go beyond
-simple counts.
+In addition to simple citation counts, scimapR implements several modern
+citation indicators.
 
 ``` r
 
@@ -155,9 +155,10 @@ sm_summary_authors(corpus) |> head(5)
 
 [`sm_self_citation()`](https://cttir.github.io/scimapR/reference/sm_self_citation.md)
 derives author (or institution) self-citation from the reference lists
-already in the corpus — no per-citation API calls. It returns per-entity
-and per-work tibbles plus a provenance trail showing which works drove
-each self-citation, suitable for an institutional report.
+already in the corpus — no per-citation API calls. The results comprise
+tibbles for individual entities and works, together with a record of the
+works underlying each self-citation. This information can be used in an
+institutional report.
 
 ``` r
 

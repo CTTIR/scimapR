@@ -107,13 +107,13 @@
 <div class="section level2">
 <h2 id="bring-your-own-relational-data-recommended">Bring your own relational data (recommended)<a class="anchor" aria-label="anchor" href="#bring-your-own-relational-data-recommended"></a>
 </h2>
-<p>If your data is already tabular – a manual tracker, an institutional
-export, a spreadsheet of works – the most robust entry point is
-<code><a href="../reference/sm_corpus_from_tables.html">sm_corpus_from_tables()</a></code>. It validates the required columns,
-coerces types, fills missing optional tables with correctly-typed 0-row
-tibbles, and returns a ready <code>sm_corpus</code>, side-stepping
-format-specific parsers entirely. A works-only corpus is perfectly
-valid:</p>
+<p>For data already available in tabular form, such as a manual tracker,
+an institutional export or a spreadsheet of works, the most robust entry
+point is <code><a href="../reference/sm_corpus_from_tables.html">sm_corpus_from_tables()</a></code>. It validates the required
+columns, coerces types, fills missing optional tables with
+correctly-typed 0-row tibbles, and returns a ready
+<code>sm_corpus</code>, side-stepping format-specific parsers entirely.
+A works-only corpus is perfectly valid:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">works</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span></span>
 <span>  work_id <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/paste.html" class="external-link">paste0</a></span><span class="op">(</span><span class="st">"W"</span>, <span class="fl">1</span><span class="op">:</span><span class="fl">3</span><span class="op">)</span>,</span>
@@ -246,8 +246,8 @@ parsers.</p>
 <span> query <span class="op">=</span> <span class="st">"spatial transcriptomics colorectal cancer"</span>,</span>
 <span> n_max <span class="op">=</span> <span class="fl">100</span></span>
 <span><span class="op">)</span></span></code></pre></div>
-<p>All API fetchers populate the provenance table for reproducibility
-tracking.</p>
+<p>Each API fetcher records provenance in the corresponding table to
+support reproducibility.</p>
 </div>
 <div class="section level2">
 <h2 id="deduplication">Deduplication<a class="anchor" aria-label="anchor" href="#deduplication"></a>

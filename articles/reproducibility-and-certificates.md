@@ -17,12 +17,11 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Why certificates?
 
-Every bibliometric analysis starts with a corpus, but most analyses
-don’t document *how* the corpus was built. scimapR’s corpus certificates
-solve this: they are structured YAML documents that record the corpus
-hash, the steps behind the corpus and the local files it was built from,
-so that another researcher can check a corpus against them and run its
-searches again.
+The corpus is the basis of any bibliometric analysis. In most analyses,
+*how* the corpus was assembled remains undocumented. In scimapR, the
+corpus hash, the individual steps and the local source files are
+recorded in structured YAML certificates. These records allow another
+researcher to verify the corpus and repeat the searches.
 
 ``` r
 
@@ -40,12 +39,12 @@ head(sm_provenance(corpus))
 #> # A tibble: 6 × 8
 #>   work_id    source    source_id_external fetch_date          query       engine
 #>   <chr>      <chr>     <chr>              <dttm>              <chr>       <chr> 
-#> 1 W000000001 synthetic NA                 2026-12-18 10:56:33 sm_example… native
-#> 2 W000000002 synthetic NA                 2026-12-18 10:56:33 sm_example… native
-#> 3 W000000003 synthetic NA                 2026-12-18 10:56:33 sm_example… native
-#> 4 W000000004 synthetic NA                 2026-12-18 10:56:33 sm_example… native
-#> 5 W000000005 synthetic NA                 2026-12-18 10:56:33 sm_example… native
-#> 6 W000000006 synthetic NA                 2026-12-18 10:56:33 sm_example… native
+#> 1 W000000001 synthetic NA                 2026-12-18 17:22:39 sm_example… native
+#> 2 W000000002 synthetic NA                 2026-12-18 17:22:39 sm_example… native
+#> 3 W000000003 synthetic NA                 2026-12-18 17:22:39 sm_example… native
+#> 4 W000000004 synthetic NA                 2026-12-18 17:22:39 sm_example… native
+#> 5 W000000005 synthetic NA                 2026-12-18 17:22:39 sm_example… native
+#> 6 W000000006 synthetic NA                 2026-12-18 17:22:39 sm_example… native
 #> # ℹ 2 more variables: scimapR_version <chr>, prompt_hash <chr>
 ```
 
@@ -66,7 +65,7 @@ cert <- sm_certificate(corpus)
 str(cert, max.level = 1)
 #> List of 20
 #>  $ certificate_version: chr "1.0"
-#>  $ created            : POSIXct[1:1], format: "2026-12-18 10:56:33"
+#>  $ created            : POSIXct[1:1], format: "2026-12-18 17:22:39"
 #>  $ scimapR_version    : chr "0.5.0"
 #>  $ r_version          : chr "4.6.2"
 #>  $ platform           : chr "unix"
@@ -132,7 +131,7 @@ sm_verify_certificate(corpus, cert)$checks[, c("check", "status")]
 #> 3 n_authors                  pass  
 #> 4 n_institutions             pass  
 #> 5 n_references               pass  
-#> 6 input:file2b2358484955.csv pass
+#> 6 input:file2c4a58602b87.csv pass
 
 # once the file changes, its check fails
 cat("10.9999/example.2,Unit B\n", file = tracker, append = TRUE)
@@ -154,7 +153,7 @@ them it stops and names the files and the code that read them.
 
 tmp <- tempfile(fileext = ".rds")
 sm_save_corpus(corpus, tmp)
-#> ✔ Corpus saved to /tmp/RtmprIHh5J/file2b2376553176.rds
+#> ✔ Corpus saved to /tmp/RtmpDCvWOD/file2c4aec03df8.rds
 loaded <- sm_load_corpus(tmp)
 nrow(loaded$works)
 #> [1] 200
@@ -166,8 +165,8 @@ nrow(loaded$works)
 
 snap_path <- tempfile(fileext = ".rds")
 sm_snapshot(corpus, snap_path)
-#> ✔ Corpus snapshot saved to /tmp/RtmprIHh5J/file2b23186883ff.rds.
-#> ℹ Size: 122K | Hash: 66fe240fbf4f
+#> ✔ Corpus snapshot saved to /tmp/RtmpDCvWOD/file2c4a6303e82.rds.
+#> ℹ Size: 121K | Hash: 66fe240fbf4f
 ```
 
 ## Citation

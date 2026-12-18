@@ -17,9 +17,10 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## What is scimapR?
 
-scimapR is a comprehensive toolkit for bibliometric and scientometric
-analysis in R. It is designed as a complement to the foundational
-[bibliometrix](https://www.bibliometrix.org/) package, adding:
+scimapR provides a comprehensive set of tools for bibliometric and
+scientometric analyses in R. It is designed as a complement to the
+foundational [bibliometrix](https://www.bibliometrix.org/) package,
+adding:
 
 - **Live corpus refresh** with staleness tracking and locking
 - **Research questions as first-class objects** with LLM-grounded
@@ -48,7 +49,7 @@ print(corpus)
 #> Sources (journals): 10
 #> Embeddings: 100 x 64
 #> Provenance: synthetic (100)
-#> Status: Unlocked (last refreshed: 2026-12-18 10:56 UTC)
+#> Status: Unlocked (last refreshed: 2026-12-18 17:22 UTC)
 ```
 
 ## Exploring the corpus

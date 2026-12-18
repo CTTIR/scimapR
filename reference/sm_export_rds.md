@@ -44,5 +44,5 @@ Other export:
 corpus <- sm_example_corpus(n_works = 10)
 path <- tempfile(fileext = ".rds")
 sm_export_rds(corpus, path)
-#> ✔ Corpus saved to /tmp/RtmpVp4sKO/file1b0b3236b8ce.rds
+#> ✔ Corpus saved to /tmp/RtmpqDF0cT/file1c3c2f2ff80b.rds
 ```

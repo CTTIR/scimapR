@@ -17,8 +17,8 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Research questions as objects
 
-scimapR treats research questions as structured objects, not just query
-strings.
+In scimapR, a research question is represented by a structured object
+extending beyond the query string.
 
 ``` r
 
@@ -39,7 +39,7 @@ print(rq)
 #> ── <sm_question> ───────────────────────────────────────────────────────────────
 #> ID: Q-ecd0161dbb634ba3
 #> Framework: PICO
-#> Created: 2026-12-18 10:56:26
+#> Created: 2026-12-18 17:22:31
 #> 
 #> Question:
 #> Does spatial transcriptomics improve outcome prediction in colorectal cancer?
@@ -70,7 +70,7 @@ print(rq)
 corpus <- sm_corpus_for_question(rq, sources = c("pubmed", "openalex"))
 ```
 
-For this vignette, we use the synthetic example corpus:
+The following analyses are based on the synthetic example corpus:
 
 ``` r
 

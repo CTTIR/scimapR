@@ -17,8 +17,8 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Acknowledgement
 
-scimapR is inspired by and designed as a complement to the excellent
-**bibliometrix** package by Massimo Aria and Corrado Cuccurullo:
+scimapR was inspired by and developed to complement the **bibliometrix**
+package by Massimo Aria and Corrado Cuccurullo:
 
 > Aria, M. & Cuccurullo, C. (2017). bibliometrix: An R-tool for
 > comprehensive science mapping analysis. *Journal of Informetrics*,

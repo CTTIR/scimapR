@@ -107,8 +107,8 @@
 <div class="section level2">
 <h2 id="beyond-the-h-index">Beyond the h-index<a class="anchor" aria-label="anchor" href="#beyond-the-h-index"></a>
 </h2>
-<p>scimapR implements several modern citation indicators that go beyond
-simple counts.</p>
+<p>In addition to simple citation counts, scimapR implements several
+modern citation indicators.</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/CTTIR/scimapR" class="external-link">scimapR</a></span><span class="op">)</span></span>
 <span><span class="va">corpus</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/sm_example_corpus.html">sm_example_corpus</a></span><span class="op">(</span>seed <span class="op">=</span> <span class="fl">42</span><span class="op">)</span></span></code></pre></div>
@@ -232,9 +232,10 @@ simplified analogue and not comparable with published Uzzi z-scores.</p>
 </h2>
 <p><code><a href="../reference/sm_self_citation.html">sm_self_citation()</a></code> derives author (or institution)
 self-citation from the reference lists already in the corpus — no
-per-citation API calls. It returns per-entity and per-work tibbles plus
-a provenance trail showing which works drove each self-citation,
-suitable for an institutional report.</p>
+per-citation API calls. The results comprise tibbles for individual
+entities and works, together with a record of the works underlying each
+self-citation. This information can be used in an institutional
+report.</p>
 <div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">sc_corpus</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/readRDS.html" class="external-link">readRDS</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/system.file.html" class="external-link">system.file</a></span><span class="op">(</span><span class="st">"extdata"</span>, <span class="st">"example_self_citation_corpus.rds"</span>,</span>
 <span>                                 package <span class="op">=</span> <span class="st">"scimapR"</span><span class="op">)</span><span class="op">)</span></span>
