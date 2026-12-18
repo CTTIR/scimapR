@@ -71,7 +71,7 @@ head(labels)
 #> Sources (journals): 5
 #> Embeddings: 6 x 64
 #> Provenance: synthetic (6)
-#> Status: Unlocked (last refreshed: 2026-12-18 10:18 UTC)
+#> Status: Unlocked (last refreshed: 2026-12-18 10:40 UTC)
 ```
 
 ## Thematic map

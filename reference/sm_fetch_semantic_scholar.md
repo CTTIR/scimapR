@@ -96,15 +96,66 @@ if (requireNamespace("curl", quietly = TRUE) && curl::has_internet()) {
   print(corpus)
 }
 #> ℹ Searching Semantic Scholar for: "bibliometrics"
-#> ℹ Fetched 5 / 5 papers.
-#> ✔ Parsed 5 Semantic Scholar papers into sm_corpus.
-#> 
-#> ── <sm_corpus> ─────────────────────────────────────────────────────────────────
-#> Works: 5 | Authors: 12 | Institutions: 0
-#> Years: 2013 - 2025
-#> Sources (journals): 3
-#> Embeddings: none
-#> Provenance: semantic_scholar (5)
-#> Status: Unlocked (last refreshed: never)
+#> Error in eval(expr, envir) : Semantic Scholar API request failed.
+#> Caused by error in `.s2_perform()`:
+#> ! Semantic Scholar request failed: HTTP 429.
+#> ℹ {"message": "Too Many Requests. Please wait and try again or apply for a key
+#>   for higher rate limits. <request> "code": "429"}
+#> [1] "Error in eval(expr, envir) : \033[1m\033[22mSemantic Scholar API request failed.\n\033[1mCaused by error in `.s2_perform()`:\033[22m\n\033[1m\033[22m\033[33m!\033[39m Semantic Scholar request failed: HTTP 429.\n\033[36mℹ\033[39m {\"message\": \"Too Many Requests. Please wait and try again or apply for a key\n  for higher rate limits. <request> \"code\": \"429\"}\n"
+#> attr(,"class")
+#> [1] "try-error"
+#> attr(,"condition")
+#> <error/scimapR_rate_limited>
+#> Error:
+#> ! Semantic Scholar API request failed.
+#> Caused by error in `.s2_perform()`:
+#> ! Semantic Scholar request failed: HTTP 429.
+#> ℹ {"message": "Too Many Requests. Please wait and try again or apply for a key
+#>   for higher rate limits. <request> "code": "429"}
+#> ---
+#> Backtrace:
+#>      ▆
+#>   1. └─pkgdown::build_site_github_pages(new_process = FALSE, install = FALSE)
+#>   2.   └─pkgdown::build_site(...)
+#>   3.     └─pkgdown:::build_site_local(...)
+#>   4.       └─pkgdown::build_reference(...)
+#>   5.         ├─pkgdown:::unwrap_purrr_error(...)
+#>   6.         │ └─base::withCallingHandlers(...)
+#>   7.         └─purrr::map(...)
+#>   8.           └─purrr:::map_(.type = "list", .x, .f, ..., .progress = .progress)
+#>   9.             ├─purrr:::with_indexed_errors(...)
+#>  10.             │ └─base::withCallingHandlers(...)
+#>  11.             └─pkgdown (local) .f(.x_i, ...)
+#>  12.               ├─base::withCallingHandlers(...)
+#>  13.               └─pkgdown:::data_reference_topic(...)
+#>  14.                 └─pkgdown:::run_examples(...)
+#>  15.                   └─pkgdown:::highlight_examples(code, topic, env = env)
+#>  16.                     └─downlit::evaluate_and_highlight(...)
+#>  17.                       └─evaluate::evaluate(code, child_env(env), new_device = TRUE, output_handler = output_handler)
+#>  18.                         ├─base::withRestarts(...)
+#>  19.                         │ └─base (local) withRestartList(expr, restarts)
+#>  20.                         │   ├─base (local) withOneRestart(withRestartList(expr, restarts[-nr]), restarts[[nr]])
+#>  21.                         │   │ └─base (local) doWithOneRestart(return(expr), restart)
+#>  22.                         │   └─base (local) withRestartList(expr, restarts[-nr])
+#>  23.                         │     └─base (local) withOneRestart(expr, restarts[[1L]])
+#>  24.                         │       └─base (local) doWithOneRestart(return(expr), restart)
+#>  25.                         ├─evaluate:::with_handlers(...)
+#>  26.                         │ ├─base::eval(call)
+#>  27.                         │ │ └─base::eval(call)
+#>  28.                         │ └─base::withCallingHandlers(...)
+#>  29.                         ├─base::withVisible(eval(expr, envir))
+#>  30.                         └─base::eval(expr, envir)
+#>  31.                           └─base::eval(expr, envir)
+#>  32.                             ├─base::try(...)
+#>  33.                             │ └─base::tryCatch(...)
+#>  34.                             │   └─base (local) tryCatchList(expr, classes, parentenv, handlers)
+#>  35.                             │     └─base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+#>  36.                             │       └─base (local) doTryCatch(return(expr), name, parentenv, handler)
+#>  37.                             └─scimapR::sm_fetch_semantic_scholar(query = "bibliometrics", n_max = 5)
+#>  38.                               ├─base::tryCatch(...)
+#>  39.                               │ └─base (local) tryCatchList(expr, classes, parentenv, handlers)
+#>  40.                               │   └─base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+#>  41.                               │     └─base (local) doTryCatch(return(expr), name, parentenv, handler)
+#>  42.                               └─scimapR:::.s2_perform(req, max_tries = 3L, max_wait = 60)
 # }
 ```
