@@ -53,7 +53,7 @@ Other corpus:
 corpus <- sm_example_corpus(n_works = 10)
 path <- tempfile(fileext = ".rds")
 sm_save_corpus(corpus, path)
-#> ✔ Corpus saved to /tmp/RtmpamaIij/file1b666dadaf3e.rds
+#> ✔ Corpus saved to /tmp/RtmpVp4sKO/file1b0b24d90a1b.rds
 loaded <- sm_load_corpus(path)
 nrow(loaded$works)
 #> [1] 10

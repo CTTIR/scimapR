@@ -69,11 +69,11 @@ Other reproducibility:
 corpus <- sm_example_corpus()
 path <- tempfile(fileext = ".rds")
 sm_snapshot(corpus, path = path)
-#> ✔ Corpus snapshot saved to /tmp/RtmpamaIij/file1b665ac254d7.rds.
-#> ℹ Size: 122K | Hash: 66fe240fbf4f
+#> ✔ Corpus snapshot saved to /tmp/RtmpVp4sKO/file1b0b5c9edec1.rds.
+#> ℹ Size: 120K | Hash: 66fe240fbf4f
 
 loaded <- sm_snapshot_load(path)
-#> ✔ Loaded corpus from /tmp/RtmpamaIij/file1b665ac254d7.rds.
+#> ✔ Loaded corpus from /tmp/RtmpVp4sKO/file1b0b5c9edec1.rds.
 #> ℹ 200 works, 80 authors.
 identical(nrow(corpus$works), nrow(loaded$works))
 #> [1] TRUE
