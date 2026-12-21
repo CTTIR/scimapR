@@ -40,7 +40,7 @@ corpus <- sm_cluster_hdbscan(corpus, min_cluster_size = 10)
 table(corpus$works$cluster_id)
 #> 
 #>  1  2  3  4  5 
-#> 45 40 39 27 49
+#> 49 27 39 40 45
 ```
 
 ### Visualise the landscape
@@ -69,7 +69,7 @@ head(labels)
 #> Sources (journals): 5
 #> Embeddings: 6 x 64
 #> Provenance: synthetic (6)
-#> Status: Unlocked (last refreshed: 2026-12-18 17:22 UTC)
+#> Status: Unlocked (last refreshed: 2026-12-21 08:59 UTC)
 ```
 
 ## Thematic map

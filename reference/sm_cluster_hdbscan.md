@@ -96,6 +96,6 @@ corpus <- sm_cluster_hdbscan(corpus, min_cluster_size = 10L)
 table(corpus$works$cluster_id)
 #> 
 #>  1  2  3  4  5 
-#> 45 39 40 27 49 
+#> 49 27 40 39 45 
 # }
 ```

@@ -70,5 +70,5 @@ Other export:
 dat <- data.frame(Author = "Smith J", Works = 10L, Citations = 150L)
 path <- tempfile(fileext = ".xlsx")
 sm_export_table(dat, path)
-#> ✔ Table saved to /tmp/RtmpqDF0cT/file1c3c1ca51f02.xlsx
+#> ✔ Table saved to /tmp/RtmppIImJs/file1b57388eb59d.xlsx
 ```
