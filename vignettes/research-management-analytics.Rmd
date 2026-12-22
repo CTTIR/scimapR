@@ -1,5 +1,6 @@
 ---
 title: "Research-management analytics: coverage, attribution, and policy evaluation"
+author: "R. Heller ([ORCID 0000-0001-8006-9742](https://orcid.org/0000-0001-8006-9742))"
 output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Research-management analytics: coverage, attribution, and policy evaluation}
@@ -30,6 +31,8 @@ resource_files:
   <img class="cttir-vignette-logo-dark" src="figures/logo-dark.svg" alt="scimapR logo" width="120" height="139" />
 </div>
 <!-- cttir-vignette-logo: end -->
+
+The Zenodo DOI `10.5281/zenodo.21889960` is reserved for `scimapR` and will resolve after publication.
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/CTTIR/scimapR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/scimapR/actions/workflows/R-CMD-check.yaml)

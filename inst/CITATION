@@ -7,7 +7,7 @@ bibentry(
   bibtype  = "Manual",
   key      = "scimapR",
   title    = "scimapR: Reproducible, Question-Driven, Embedding-Aware Science Mapping",
-  author   = person("R.", "Heller"),
+  author   = person("R.", "Heller", comment = c(ORCID = "0000-0001-8006-9742")),
   year     = "2026",
   note     = paste("R package version", meta$Version),
   url      = "https://github.com/CTTIR/scimapR"
