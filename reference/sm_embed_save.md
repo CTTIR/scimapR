@@ -46,7 +46,7 @@ Other embedding:
 corpus <- sm_example_corpus(with_embeddings = TRUE)
 path <- tempfile(fileext = ".rds")
 sm_embed_save(corpus, path)
-#> ✔ Embeddings saved to /tmp/RtmpygOhMM/file1b917860cc16.rds.
+#> ✔ Embeddings saved to /tmp/Rtmp8714o8/file1c303b98654e.rds.
 #> ℹ 200 works x 64 dimensions, embeddings whose model is not recorded.
 file.exists(path)
 #> [1] TRUE

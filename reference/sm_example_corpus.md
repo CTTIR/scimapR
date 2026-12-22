@@ -75,5 +75,5 @@ print(corpus)
 #> Sources (journals): 10
 #> Embeddings: 200 x 64
 #> Provenance: synthetic (200)
-#> Status: Unlocked (last refreshed: 2026-12-21 15:09 UTC)
+#> Status: Unlocked (last refreshed: 2026-12-22 10:43 UTC)
 ```

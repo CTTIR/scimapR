@@ -35,7 +35,7 @@ Other screening:
 ``` r
 path <- tempfile(fileext = ".ris")
 sm_export_covidence(sm_example_corpus(n_works = 2), path)
-#> ✔ Exported 2 works to /tmp/RtmpygOhMM/file1b914c02fa05.ris
+#> ✔ Exported 2 works to /tmp/Rtmp8714o8/file1c30b4c0616.ris
 readLines(path, n = 3)
 #> [1] "TY  - JOUR"                                                 
 #> [2] "ID  - W000000001"                                           

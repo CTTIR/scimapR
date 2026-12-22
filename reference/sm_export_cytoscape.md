@@ -41,6 +41,6 @@ Other export:
 corpus <- sm_example_corpus()
 net <- sm_network_cocitation(corpus)
 sm_export_cytoscape(net, tempfile(fileext = ".json"))
-#> ✔ Network exported for Cytoscape to /tmp/RtmpygOhMM/file1b914aae9e67.json
+#> ✔ Network exported for Cytoscape to /tmp/Rtmp8714o8/file1c30260c134.json
 # }
 ```

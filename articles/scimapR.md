@@ -2,6 +2,9 @@
 
 ![scimapR logo](figures/logo.svg)![scimapR logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889960` is reserved for `scimapR` and
+will resolve after publication.
+
 [![R-CMD-check](https://github.com/CTTIR/scimapR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/scimapR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/scimapR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/scimapR/)
 [![Codecov test
@@ -49,7 +52,7 @@ print(corpus)
 #> Sources (journals): 10
 #> Embeddings: 100 x 64
 #> Provenance: synthetic (100)
-#> Status: Unlocked (last refreshed: 2026-12-21 15:10 UTC)
+#> Status: Unlocked (last refreshed: 2026-12-22 10:46 UTC)
 ```
 
 ## Exploring the corpus

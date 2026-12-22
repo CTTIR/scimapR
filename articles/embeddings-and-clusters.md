@@ -2,6 +2,9 @@
 
 ![scimapR logo](figures/logo.svg)![scimapR logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889960` is reserved for `scimapR` and
+will resolve after publication.
+
 [![R-CMD-check](https://github.com/CTTIR/scimapR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/scimapR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/scimapR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/scimapR/)
 [![Codecov test
@@ -69,7 +72,7 @@ head(labels)
 #> Sources (journals): 5
 #> Embeddings: 6 x 64
 #> Provenance: synthetic (6)
-#> Status: Unlocked (last refreshed: 2026-12-21 15:10 UTC)
+#> Status: Unlocked (last refreshed: 2026-12-22 10:45 UTC)
 ```
 
 ## Thematic map
